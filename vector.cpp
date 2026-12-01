@@ -1,9 +1,17 @@
 #include <iostream>
 #include <vector>
-#include<bits/stdc++.h>
-#include<stdexcept>
 #include <unordered_map>
-#include<fstream>
+#include <stdexcept>
+#include <fstream>
+#include <string>
+#include <queue>
+#include <cmath>
+#include <memory>
+#include <sstream>
+#include <limits>
+#include <algorithm>
+#include <utility>
+#include <iomanip>
 using namespace std;
 
 class VectorStore {
